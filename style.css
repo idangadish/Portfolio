@@ -133,16 +133,20 @@ margin: 0 auto;
 .container {
 background-color: rgba(0, 0, 0, 0.5);
 max-width: 100%;
-padding: 10px 0;
 }
 
 .nav-link {
 color: #ffffff !important;            
 background-color: #9b2a77 !important; 
 border-radius: 8px;
-margin: 10px 20px;                     
 transition: background-color 0.3s ease;
 }
+
+.nav-item {
+  margin-right: 30px; 
+  margin-bottom: 8px; 
+}
+
 
 .nav-link:hover {
 background-color: #a557c7 !important;
@@ -175,6 +179,7 @@ box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.3);
   overflow-x: auto;               
   -webkit-overflow-scrolling: touch; 
 }
+
 
 @keyframes backgroundAnimation {
 0% { background-position: 0% 50%; }
