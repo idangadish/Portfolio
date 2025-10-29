@@ -194,4 +194,21 @@ flex-direction: column;
 align-items: center; 
 }
 
+.highlight-text{
+      font-size: 1.5rem;
+}
+
+.svg-img{
+     width: 80px
+}
+
+.meduim-text{
+     font-size: 1rem;
+}
+
+.small-text{
+     font-size: 0.8rem;
+}
+
+
 }
