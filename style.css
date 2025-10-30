@@ -226,9 +226,13 @@ background-color: #a557c7 !important;
   display: block; 
 }
 
+main {
+  transition: all 0.3s ease;
+}
+
+
 main.shifted {
   margin-left: 90px;
-  transition: margin-left 0.3s;
 }
 
 
@@ -247,13 +251,6 @@ background-size: cover;
 background-position: center; 
 border-radius: 1rem;
 box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.3);
-}
-
-
-.nav-wrapper {
-  overflow-x: auto;         
-  white-space: nowrap;      
-  -webkit-overflow-scrolling: touch; 
 }
 
 
