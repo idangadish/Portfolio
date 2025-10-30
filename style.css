@@ -7,11 +7,6 @@ animation: backgroundAnimation 10s ease infinite;
 
 }
 
-main {
-  margin-left: 100px;    
-  transition: margin-left 0.3s;
-}
-
 .scroll-left {
   opacity: 0;
   transform: translateX(-50px);
@@ -181,8 +176,18 @@ max-width: 100%;
 }
 
 .menu-item {
-background-color: #9b2a77 !important; 
-border-radius: 8px;
+  background-color: #9b2a77 !important; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;    
+  justify-content: center;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  margin-bottom: 10px;
+  padding: 5px;
+  transition: 0.5s ease;
+
 }
 
 
@@ -192,56 +197,40 @@ background-color: #a557c7 !important;
 
 
 .sidebar {
-  position: fixed;  
+  width: 50px;
+  height: 100vh;
+  position: fixed;
   top: 0;
   left: 0;
-  width: 100px;
-  height: 100vh;
-  background-color: #2f323a;
   color: white;
   display: flex;
   flex-direction: column;
   align-items: center;
   transition: width 0.3s;
-  z-index: 1000;   
-}
-.sidebar.active {
-  width: 180px;
-}
-
-.hamburger {
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 10px;
-}
-
-.menu-item {
-  padding: 15px;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-margin-bottom: 20px;
+  z-index: 1000;
 }
 
 
-.menu-item i {
-  font-size: 1.5rem;
-  transition: 0.5s ease;
-}
-
-.sidebar .menu-item span {
+.sidebar .menu,
+.sidebar h1 {
   display: none;
 }
 
-.sidebar.active .menu-item span {
-  display: inline;
+.sidebar.active {
+  background-color: #2f323a;
+  width: 90px;
+}
+
+.sidebar.active .menu,
+.sidebar.active h1 {
+  display: block; 
 }
 
 main.shifted {
-  margin-left: 180px;       
+  margin-left: 90px;
+  transition: margin-left 0.3s;
 }
+
 
 .introtuction-container{
 width: 100%;
