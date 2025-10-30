@@ -4,6 +4,31 @@ font-family: "Libre Baskerville", serif;
 background: linear-gradient(90deg, rgba(155, 42, 119, 1) 0%, rgba(165, 87, 199, 1) 50%, rgba(83, 160, 237, 1) 100%);
 background-size: 200% 200%;
 animation: backgroundAnimation 10s ease infinite;
+
+}
+
+main {
+  margin-left: 100px;    
+  transition: margin-left 0.3s;
+}
+
+.scroll-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: all 0.8s ease-out;
+}
+
+.scroll-right {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: all 0.8s ease-out;
+}
+
+
+.scroll-left.active,
+.scroll-right.active{
+  opacity: 1;
+  transform: translateX(0) translateY(0); 
 }
 .start-position {
 display: flex;
@@ -17,10 +42,13 @@ width: 100%;
 display: flex;
 flex-direction: column;
 align-items: center;
-animation: fadeInForm 3s forwards;
 margin: 20px;
 }
 
+.first-animation{
+animation: fadeInForm 3s forwards;
+
+}
 .svg-img {
 color: white;
 width: 120px
@@ -107,7 +135,6 @@ text-align: center;
      border: 5px solid #9b2a77;
      border-radius: 12px;
      width:100%;
-     display: inline-block;
 }
 
 .circle-img{
@@ -153,22 +180,67 @@ background-color: rgba(0, 0, 0, 0.5);
 max-width: 100%;
 }
 
-.nav-link {
-color: #ffffff !important;            
+.menu-item {
 background-color: #9b2a77 !important; 
 border-radius: 8px;
-transition: background-color 0.3s ease;
-}
-
-.nav-item {
-  margin-right: 30px; 
-  margin-bottom: 8px; 
 }
 
 
-.nav-link:hover {
+.menu-item:hover {
 background-color: #a557c7 !important;
-color: white !important;
+}
+
+
+.sidebar {
+  position: fixed;  
+  top: 0;
+  left: 0;
+  width: 100px;
+  height: 100vh;
+  background-color: #2f323a;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: width 0.3s;
+  z-index: 1000;   
+}
+.sidebar.active {
+  width: 180px;
+}
+
+.hamburger {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.menu-item {
+  padding: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+margin-bottom: 20px;
+}
+
+
+.menu-item i {
+  font-size: 1.5rem;
+  transition: 0.5s ease;
+}
+
+.sidebar .menu-item span {
+  display: none;
+}
+
+.sidebar.active .menu-item span {
+  display: inline;
+}
+
+main.shifted {
+  margin-left: 180px;       
 }
 
 .introtuction-container{
@@ -212,7 +284,7 @@ to { opacity: 1; transform: translateY(0); }
 grid-template-columns: 1fr;
 }
 .image-row img { 
-width: 280px;
+width: 240px;
 height: auto;
 }
 }
