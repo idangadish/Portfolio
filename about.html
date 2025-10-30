@@ -13,11 +13,12 @@
    <body>
       <div id="navbar"></div>
       <div class="background-container">
-         <div class="introtuction-container">
+         <h2>A little bit about myself :)</h2>
+         <div class="introtuction-container mt-5">
             <p class="highlight-text">Hello, my name is Idan Gadish. I’m 24 years old. I have 2 sisters and a cat (that I’m allergic to, haha).</p>
             <p class="highlight-text">Do you want to see a picture of him?</p>
             <p class="highlight-text" id="cat-image-click">Click here!!</p>
-            <img class="profile-image" src="./assets/images/cat.png.jpg" alt="cat-image" style="display:none;"/>
+            <img class="profile-image cat-image" src="./assets/images/cat.png.jpg" alt="cat-image" style="display:none;"/>
          </div>
          <p class="meduim-text" class="meduim-text">I enjoy cozy cafés, sipping hot coffee while chatting with friends, and discovering new spots around the world. I love spending time in nature, exploring trails, and enjoying the calm of the outdoors. Comedy movies always make me laugh, and I appreciate moments that combine relaxation, fun, and good company.</p>
       </div>
@@ -27,7 +28,7 @@
             $("#navbar").load("navbar.html");
             
            $("#cat-image-click").click(function() {
-         $(".profile-image")
+         $(".cat-image")
          .fadeIn(800)
          .delay(1000) 
          .fadeOut(800);

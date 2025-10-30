@@ -5,19 +5,25 @@ background: linear-gradient(90deg, rgba(155, 42, 119, 1) 0%, rgba(165, 87, 199, 
 background-size: 200% 200%;
 animation: backgroundAnimation 10s ease infinite;
 }
-
+.start-position {
+display: flex;
+align-items: flex-start;
+justify-content: flex-start;
+text-align: start;
+width: 100%;
+}
 
 .background-container {
 display: flex;
 flex-direction: column;
 align-items: center;
 animation: fadeInForm 3s forwards;
-margin: 50px;
+margin: 20px;
 }
 
 .svg-img {
 color: white;
-width: 150px
+width: 120px
 }
 
 .background-container i {
@@ -26,12 +32,9 @@ margin-right: 10px;
 color: white;
 }
 
-#myCarousel {
-animation: fadeInForm 3s forwards;
-}
 
 #myCarousel .carousel-item {
-height: 85vh;
+     height:60vh;
 }
 
 #myCarousel .carousel-caption {
@@ -42,8 +45,6 @@ text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
 
 .button{
 margin-top: 20px;
-background-color: white;
-color: black;
 border: 1px solid;
 }
 
@@ -51,8 +52,6 @@ border: 1px solid;
 display: grid;
 grid-template-columns: 1.5fr 1fr;
 gap: 40px;
-margin: 50px;
-animation: fadeInForm 3s forwards;
 }
 
 .image-row {
@@ -71,18 +70,7 @@ max-height: 360px;
 max-width: 100%;
 height: auto;
 justify-self: center; 
-margin: 0 auto;     
-}
-
-.grid-container h3 {
-font-size: 1.4rem;
-color: white;
-font-weight: bold;
-}
-
-.list-title{
-font-size: 1.2rem;
-color: white;
+margin: 30px;     
 }
 
 
@@ -91,6 +79,13 @@ margin: 10px;
 color: white;
 font-weight: bold;
 text-align: center;
+}
+
+.title{
+     background-color:white;
+     color:#9b2a77;
+     padding: 10px;
+     border: 5px solid ;
 }
 
 .highlight-text {
@@ -106,19 +101,42 @@ text-align: center;
      font-size: 1.2rem;
 }
 
-.start-position {
-display: flex;
-align-items: flex-start;
-justify-content: flex-start;
-text-align: start;
-width: 100%;
+.circle-text{
+     background-color: #9b2a77;;
+     padding: 5px;
+     border: 5px solid #9b2a77;
+     border-radius: 12px;
+     width:100%;
+     display: inline-block;
 }
+
+.circle-img{
+     background-color: #a557c7;
+     padding: 5px;
+     border: 5px solid #a557c7;
+     border-radius: 30px;
+     width:fit-content;
+     color: white;
+}
+
+.subtitle{
+      margin: 20px;
+     color: #d19aca;
+}
+
+.fit-content{
+          width:fit-content;
+
+}
+
 
 .profile-image {
 border-radius: 50%;
 margin-top: 5vh;
 width: 200px; 
 height: auto;
+background-color: #9b2a77;
+padding: 10px;
 }
 
 .image-column img {
@@ -170,13 +188,10 @@ border-radius: 1rem;
 box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.3);
 }
 
-.nav-wrapper {
-  overflow-x: auto;    
-  white-space: nowrap;
-}
 
 .nav-wrapper {
-  overflow-x: auto;               
+  overflow-x: auto;         
+  white-space: nowrap;      
   -webkit-overflow-scrolling: touch; 
 }
 
@@ -197,24 +212,29 @@ to { opacity: 1; transform: translateY(0); }
 grid-template-columns: 1fr;
 }
 .image-row img { 
-max-width: 400px;
-max-height: 400px;
+width: 280px;
+height: auto;
 }
 }
 
 
-@media (max-width: 650px) {
+@media (max-width: 780px) {
 .image-row {
 flex-direction: column;
 align-items: center; 
 }
 
+.image-row img { 
+width: 200px;
+height: auto;
+}
+
 .highlight-text{
-      font-size: 1.5rem;
+      font-size: 1rem;
 }
 
 .svg-img{
-     width: 80px
+     width: 60px;
 }
 
 .profile-image{
